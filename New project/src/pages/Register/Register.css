@@ -1,0 +1,78 @@
+.register-wrap {
+  width: 100vw;
+  height: 100vh;
+  /* background-color: aqua; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 18px;
+}
+.register-contents {
+  width: 50%;
+  background-color: bisque;
+  height: auto;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 10px;
+}
+.register-input {
+  display: flex;
+  flex-direction: column;
+}
+.register-input input {
+  height: 40px;
+  padding-left: 10px;
+  outline: none;
+}
+.register-btn {
+  width: 100px;
+  padding: 10px;
+  background-color: white;
+  border: 1px solid blue;
+  color: blue;
+  cursor: pointer;
+  border-radius: 10px;
+}
+.register-btn:hover {
+  background-color: blue;
+  color: white;
+  border: none;
+}
+.register-btn-wrap {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.register-password {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.pass-eye {
+  position: absolute;
+  top: 30px;
+  right: 10px;
+}
+.register-password input {
+  height: 40px;
+  padding-left: 10px;
+  outline: none;
+}
+.register-confirm-password {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+.register-confirm-password input {
+  height: 40px;
+  padding-left: 10px;
+  outline: none;
+}
+.pass-eye-confirm{
+  position: absolute;
+  top: 30px;
+  right: 10px;
+}

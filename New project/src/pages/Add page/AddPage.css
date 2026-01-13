@@ -1,0 +1,29 @@
+.addpage-wrap {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ad-page-contents {
+  background-color: aquamarine;
+  height: auto;
+  width: 350px;
+  padding: 10px;
+}
+.ad-blog-task input {
+  width: 100%;
+  height: 30px;
+  padding-left: 10px;
+  outline: none;
+}
+.ad-blog-btn-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ad-blog-btn {
+  width: 100px;
+  padding: 5px;
+  cursor: pointer;
+}
